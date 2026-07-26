@@ -18,20 +18,19 @@ export default function Hero() {
             transition={{ duration: 0.6 }}
           >
             <span className="inline-flex rounded-full border border-green-500/30 bg-green-500/10 px-4 py-2 text-sm font-medium text-green-400">
-              Sistema completo para restaurantes
+              Sistema completo de Cardápio Digital
             </span>
 
             <h1 className="mt-5 text-4xl font-black leading-tight md:text-5xl">
-              Seu restaurante recebendo pedidos pelo{" "}
+              Receba pedidos online com seu{" "}
               <span className="gradient-text">
                 próprio cardápio digital
               </span>
             </h1>
 
             <p className="mt-5 max-w-xl text-lg leading-7 text-zinc-400">
-              Cadastre produtos, compartilhe um QR Code exclusivo, receba
-              pedidos em tempo real e gerencie tudo pelo aplicativo do
-              comerciante.
+              QR Code exclusivo, gestão de produtos e painel de pedidos para
+              qualquer negócio que venda por delivery.
             </p>
 
             <ul className="mt-6 space-y-2 text-zinc-300">
@@ -85,7 +84,7 @@ export default function Hero() {
 
               <div className="relative h-[280px] w-[160px] overflow-hidden rounded-2xl border border-zinc-800 shadow-2xl">
                 <Image
-                  src="/images/Comerciante produtos.jpg"
+                  src="/images/produtos.jpg"
                   alt="Painel do Comerciante"
                   fill
                   priority

@@ -2,24 +2,24 @@ import Image from "next/image";
 
 const features = [
   {
-    image: "/images/Painel.jpg",
-    title: "Painel do Comerciante",
+    image: "/images/painel.jpg",
+    title: "Painel de Gestão",
     description:
-      "Gerencie produtos, pedidos e seu restaurante em um único lugar.",
+      "Gerencie produtos, pedidos e acompanhe o desempenho do seu negócio em um único lugar.",
     contain: false,
   },
   {
-    image: "/images/Pedidos.jpg",
+    image: "/images/pedidos.jpg",
     title: "Pedidos em Tempo Real",
     description:
-      "Receba e acompanhe os pedidos conforme chegam ao aplicativo.",
+      "Receba, acompanhe e atualize o status dos pedidos de forma rápida e organizada.",
     contain: false,
   },
   {
     image: "/images/qrcode.jpg",
     title: "QR Code Exclusivo",
     description:
-      "Compartilhe seu cardápio digital com um QR Code exclusivo.",
+      "Compartilhe seu cardápio digital com um QR Code exclusivo e facilite o acesso dos clientes.",
     contain: true,
   },
 ];
@@ -37,12 +37,12 @@ export default function Features() {
           </span>
 
           <h2 className="mt-3 text-3xl font-bold md:text-4xl">
-            Tudo para vender mais
+            Tudo o que você precisa para vender mais
           </h2>
 
           <p className="mx-auto mt-3 max-w-2xl text-zinc-400">
-            As principais ferramentas para administrar seu restaurante e receber
-            pedidos online.
+            Organize seu catálogo, receba pedidos online, acompanhe cada venda e
+            compartilhe seu cardápio digital de forma simples e profissional.
           </p>
         </div>
 

@@ -7,18 +7,55 @@ const geist = Geist({
 });
 
 export const metadata: Metadata = {
-  title: "Cardápio Pro | Sistema para Restaurantes",
+  metadataBase: new URL("https://cardapiopro-site.vercel.app"),
+
+  title: "Cardápio Pro | Sistema de Cardápio Digital",
+
   description:
-    "Cardápio Digital com QR Code, pedidos online e gestão completa para restaurantes.",
+    "Sistema de Cardápio Digital com QR Code, pedidos online e gestão completa para negócios que vendem por delivery. Ideal para restaurantes, pizzarias, hamburguerias, lanchonetes, marmitarias, açaiterias, cafeterias, docerias e muito mais.",
+
   keywords: [
     "cardápio digital",
+    "cardápio online",
     "qr code",
-    "restaurante",
-    "pedidos online",
     "delivery",
+    "pedidos online",
+    "restaurante",
+    "pizzaria",
+    "hamburgueria",
+    "lanchonete",
+    "marmitaria",
+    "açaí",
+    "cafeteria",
+    "doceria",
     "cardápio pro",
   ],
+
   authors: [{ name: "Cardápio Pro" }],
+
+  openGraph: {
+    title: "Cardápio Pro | Sistema de Cardápio Digital",
+
+    description:
+      "Receba pedidos online pelo seu próprio cardápio digital. Ideal para qualquer negócio que venda por delivery.",
+
+    url: "https://cardapiopro-site.vercel.app",
+
+    siteName: "Cardápio Pro",
+
+    locale: "pt_BR",
+
+    type: "website",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+
+    title: "Cardápio Pro | Sistema de Cardápio Digital",
+
+    description:
+      "Receba pedidos online pelo seu próprio cardápio digital.",
+  },
 };
 
 export default function RootLayout({
