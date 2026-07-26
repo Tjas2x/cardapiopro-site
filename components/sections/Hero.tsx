@@ -84,7 +84,7 @@ export default function Hero() {
 
               <div className="relative h-[280px] w-[160px] overflow-hidden rounded-2xl border border-zinc-800 shadow-2xl">
                 <Image
-                  src="/images/produtos.jpg"
+                  src="/Images/produtos.jpg"
                   alt="Painel do Comerciante"
                   fill
                   priority
