@@ -1,26 +1,167 @@
 @import "tailwindcss";
 
+/* =====================================================
+   Cardápio Pro
+===================================================== */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #09090b;
+  --surface: #18181b;
+  --surface-hover: #27272a;
+
+  --foreground: #ffffff;
+  --muted: #a1a1aa;
+
+  --primary: #22c55e;
+  --primary-hover: #16a34a;
+
+  --secondary: #06b6d4;
+
+  --border: #27272a;
+
+  --radius: 18px;
+
+  --max-width: 1220px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+/* =====================================================
+   Base
+===================================================== */
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* =====================================================
+   Links
+===================================================== */
+
+a {
+  text-decoration: none;
+  transition: all .25s ease;
+}
+
+/* =====================================================
+   Seleção
+===================================================== */
+
+::selection {
+  background: var(--primary);
+  color: white;
+}
+
+/* =====================================================
+   Scroll
+===================================================== */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #52525b;
+}
+
+/* =====================================================
+   Utilitários
+===================================================== */
+
+.container-site {
+  width: min(var(--max-width), calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.section {
+  padding: 64px 0;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition:
+    transform .25s ease,
+    border-color .25s ease,
+    box-shadow .25s ease;
+}
+
+.card:hover {
+  border-color: var(--primary);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0,0,0,.25);
+}
+
+.gradient-text {
+  background: linear-gradient(
+    90deg,
+    var(--primary),
+    var(--secondary)
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+/* =====================================================
+   Imagens
+===================================================== */
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* =====================================================
+   Vídeos
+===================================================== */
+
+video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
+
+/* =====================================================
+   Responsivo
+===================================================== */
+
+@media (max-width: 1024px) {
+
+  .section {
+    padding: 56px 0;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .section {
+    padding: 48px 0;
+  }
+
+  .container-site {
+    width: min(var(--max-width), calc(100% - 1.5rem));
+  }
+
 }
