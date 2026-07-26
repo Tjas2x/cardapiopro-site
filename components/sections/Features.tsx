@@ -2,7 +2,7 @@ import Image from "next/image";
 
 const features = [
   {
-    image: "Images/painel.jpg",
+    image: "/Images/painel.jpg",
     title: "Painel de Gestão",
     description:
       "Gerencie produtos, pedidos e acompanhe o desempenho do seu negócio em um único lugar.",
