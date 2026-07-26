@@ -2,22 +2,22 @@ import Image from "next/image";
 
 const steps = [
   {
-    image: "/images/login.jpg",
+    image: "/Images/login.jpg",
     title: "1. Faça o login",
     description: "Entre na sua conta de forma rápida e segura.",
   },
   {
-    image: "/images/cadastro.jpg",
+    image: "/Images/cadastro.jpg",
     title: "2. Cadastre seu restaurante",
     description: "Configure seu restaurante e comece gratuitamente.",
   },
   {
-    image: "/images/produtos.jpg",
+    image: "/Images/produtos.jpg",
     title: "3. Monte seu cardápio",
     description: "Cadastre produtos e organize seu cardápio digital.",
   },
   {
-    image: "/images/painel.jpg",
+    image: "/Images/painel.jpg",
     title: "4. Receba pedidos",
     description: "Acompanhe os pedidos e administre tudo pelo painel.",
   },

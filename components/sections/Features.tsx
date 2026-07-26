@@ -2,21 +2,21 @@ import Image from "next/image";
 
 const features = [
   {
-    image: "/images/painel.jpg",
+    image: "Images/painel.jpg",
     title: "Painel de Gestão",
     description:
       "Gerencie produtos, pedidos e acompanhe o desempenho do seu negócio em um único lugar.",
     contain: false,
   },
   {
-    image: "/images/pedidos.jpg",
+    image: "/Images/pedidos.jpg",
     title: "Pedidos em Tempo Real",
     description:
       "Receba, acompanhe e atualize o status dos pedidos de forma rápida e organizada.",
     contain: false,
   },
   {
-    image: "/images/qrcode.jpg",
+    image: "/Images/qrcode.jpg",
     title: "QR Code Exclusivo",
     description:
       "Compartilhe seu cardápio digital com um QR Code exclusivo e facilite o acesso dos clientes.",
